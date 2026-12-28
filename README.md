@@ -3,7 +3,7 @@
 
 
 <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=375BF7&center=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Juan+David+Bello+Aguilar;Bogot%C3%A1%2C+Colombia;Full+Stack+Developer;Angular+%E2%80%A2+TS+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+SQL+%E2%80%A2+AWS;AI+enthusiast+%F0%9F%A4%96;Team+player+%F0%9F%A4%9D;Problem+solver+%F0%9F%92%A1;Learning+every+day+%F0%9F%93%9A;Clean+code+%26+best+practices;3%2B+years+experience+%F0%9F%9A%80" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=375BF7&center=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Juan+David+Bello+Aguilar;Bogot%C3%A1%2C+Colombia;Full+Stack+Developer;Angular+%E2%80%A2+TS+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+SQL;AI+enthusiast+%F0%9F%A4%96;Team+player+%F0%9F%A4%9D;Problem+solver+%F0%9F%92%A1;Learning+every+day+%F0%9F%93%9A;Clean+code+%26+best+practices;1%2B+year+experience+%F0%9F%9A%80" />
 </p>
 
 ## 🎯 About Me
@@ -19,7 +19,7 @@
 const juanBello = {
     role: "Full Stack Developer | AI Enthusiast",
     location: "Bogotá, Colombia 🇨🇴",
-    experience: "3+ years",,
+    experience: "1+ year",,
 
     building: [
         "Web Applications",
@@ -98,7 +98,7 @@ const juanBello = {
 ## 🛠️  Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,sass,tailwind,bootstrap,dotnet,cs,nodejs,express,java,spring,python,tensorflow,mysql,postgres,mongodb,aws,git,github,vscode,visualstudio,figma,postman,npm,pnpm,linux,bash,docker,kubernetes,discord,notion,vercel"/>
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,sass,tailwind,bootstrap,dotnet,cs,nodejs,express,java,spring,python,tensorflow,mysql,postgres,mongodb,git,github,vscode,visualstudio,figma,postman,npm,pnpm,linux,bash,docker,kubernetes,discord,notion,vercel"/>
 </p>
 
 <p align="center">
